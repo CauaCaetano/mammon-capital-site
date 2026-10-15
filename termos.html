@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mammon Capital Terms</title>
+<meta name="description" content="Mammon Capital terms of use and risks, version 2026-10-08: software in closed beta, no guaranteed profit, possible losses.">
+<link rel="icon" type="image/png" href="media/favicon-64.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Archivo:wdth,wght@62..125,300..700&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+:root { color-scheme: dark; --void: #070605; --ink: #0e0b09; --ink-2: #15110d; --bone: #efe6d3; --ash: #9b9081; --smoke: #6b6257;
+  --line: rgba(239,230,211,.12); --gold: #e9b44c; --gold-hi: #ffd98a; --blood: #c41e2a; --blood-hi: #ff4752; --gain: #41d98a;
+  --display: "Bodoni Moda", Georgia, serif; --sans: "Archivo", "Helvetica Neue", Arial, sans-serif; --mono: "Geist Mono", ui-monospace, Consolas, monospace; }
+* { box-sizing: border-box; }
+html { background: var(--void); scroll-behavior: smooth; scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 84px); }
+body { margin: 0; background: var(--void); color: var(--bone); font: 400 16px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; height: auto; }
+a { color: var(--gold-hi); }
+.wrap { max-width: 1100px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 40px); }
+header.top { position: sticky; top: 0; z-index: 10; background: rgba(7,6,5,.86); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px); }
+header.top .wrap { display: flex; align-items: center; gap: 12px; height: 64px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--bone); font: 500 1.25rem var(--display); }
+.brand img { width: 30px; height: 30px; }
+.beta { font: 600 .66rem/1 var(--mono); letter-spacing: .08em; color: #1a1004; background: linear-gradient(180deg, var(--gold-hi), var(--gold)); padding: 6px 9px; border-radius: 999px; white-space: nowrap; text-decoration: none; }
+header.top nav { margin-left: auto; display: flex; gap: 4px; align-items: center; }
+header.top nav a { color: var(--ash); text-decoration: none; font-size: .9rem; padding: 8px 11px; border-radius: 999px; white-space: nowrap; }
+header.top nav a:hover, header.top nav a[aria-current] { color: var(--bone); background: rgba(239,230,211,.06); }
+.lang-pick { display: inline-flex; align-items: center; gap: 6px; color: var(--ash); font-size: .85rem; }
+.lang-pick select { background: transparent; color: var(--bone); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; font: 500 .82rem var(--sans); }
+.lang-pick option { background: #120e0a; }
+.hero { padding-block: 56px 20px; }
+.label { font: 600 .72rem var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+h1 { font: 400 clamp(2.4rem, 1.4rem + 4vw, 4.2rem)/1 var(--display); margin: 12px 0 14px; text-wrap: balance; }
+h2 { font: 400 clamp(1.8rem, 1.2rem + 2vw, 2.6rem)/1.05 var(--display); margin: 0; text-wrap: balance; }
+h3 { font: 500 1.35rem/1.15 var(--display); margin: 0; }
+.lede { color: var(--ash); max-width: 62ch; font-size: 1.1rem; margin: 0; }
+.cats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+.cats button { font: 500 .9rem var(--sans); color: var(--ash); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer; }
+.cats button[aria-pressed="true"] { color: #1a1004; background: linear-gradient(180deg, var(--gold-hi), var(--gold)); border-color: transparent; }
+.cats button:hover { color: var(--bone); border-color: rgba(233,180,76,.5); }
+.cats button[aria-pressed="true"]:hover { color: #1a1004; }
+.howto { margin-top: 40px; padding: 28px; border: 1px solid rgba(233,180,76,.4); border-radius: 18px; background: radial-gradient(70% 90% at 90% 0%, rgba(196,30,42,.14), transparent 70%), linear-gradient(160deg, #17110a, var(--ink)); }
+.plats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+.plats a { display: grid; gap: 6px; align-content: start; padding: 16px; border: 1px solid var(--line); border-radius: 14px; text-decoration: none; color: var(--bone); background: rgba(7,6,5,.5); }
+.plats a:hover { border-color: rgba(233,180,76,.5); }
+.plats small { color: var(--ash); }
+.plats .st { font: 600 .66rem var(--mono); letter-spacing: .08em; color: var(--gain); }
+.plats .st.web { color: var(--gold); }
+.guide { padding-block: 48px; border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 36px; align-items: start; }
+.guide[hidden] { display: none; }
+.guide h3 { margin-top: 22px; }
+.guide ol, .guide ul { margin: 12px 0 0; padding-left: 22px; display: grid; gap: 8px; }
+.guide li::marker { color: var(--gold); font-weight: 600; }
+.guide p { color: var(--ash); }
+.warn { border: 1px solid rgba(255,71,82,.45); background: rgba(196,30,42,.08); border-radius: 12px; padding: 12px 14px; color: #ffc9cd; margin-top: 16px; font-size: .95rem; }
+.ok { border: 1px solid rgba(65,217,138,.4); background: rgba(65,217,138,.06); border-radius: 12px; padding: 12px 14px; color: #c9f5dc; margin-top: 16px; font-size: .95rem; }
+figure { margin: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--ink); }
+figure + figure { margin-top: 14px; }
+figcaption { padding: 10px 14px; color: var(--ash); font-size: .88rem; }
+.lang-note { display: block; padding: 0 14px 10px; color: var(--gold); font-size: .8rem; }
+code { font-family: var(--mono); font-size: .9em; background: rgba(239,230,211,.06); padding: 1px 6px; border-radius: 6px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 20px; border-radius: 999px; text-decoration: none; font-weight: 600; color: #1a1004; background: linear-gradient(180deg, var(--gold-hi), var(--gold)); margin-top: 18px; }
+.btn.line { color: var(--bone); background: none; border: 1px solid var(--line); }
+.steps4 { list-style: none; padding: 0 !important; display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px !important; counter-reset: u; }
+.steps4 li { padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(160deg, var(--ink-2), var(--ink)); display: grid; gap: 4px; }
+.steps4 li::before { counter-increment: u; content: counter(u); width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--gold); color: var(--gold); display: grid; place-items: center; font: 500 .75rem var(--mono); }
+.steps4 span { color: var(--ash); font-size: .88rem; }
+.tag { display: inline-block; font: 600 .66rem var(--mono); letter-spacing: .08em; color: var(--gold); border: 1px solid rgba(233,180,76,.45); border-radius: 999px; padding: 3px 8px; margin-right: 6px; }
+.empty { color: var(--ash); padding-block: 40px; }
+footer { border-top: 1px solid var(--line); padding-block: 32px calc(env(safe-area-inset-bottom, 0px) + 32px); color: var(--smoke); font-size: .85rem; }
+:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 3px; border-radius: 6px; }
+@media (max-width: 960px) { .plats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 860px) { .guide { grid-template-columns: 1fr; gap: 22px; } header.top nav a.hide-s { display: none; } .steps4 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .plats, .steps4 { grid-template-columns: 1fr; } header.top nav { gap: 0; } header.top nav a.hide-xs { display: none; } .howto { padding: 20px; } header.top .beta { display: none; } }
+</style>
+<style>.terms { max-width: 72ch; padding-block: 48px; } .terms h1 { font-size: clamp(1.8rem, 1.2rem + 2vw, 2.6rem); } .terms p { color: var(--bone); } .terms .meta { color: var(--ash); }</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="media/seal-128.png" alt="" width="30" height="30">Mammon</a>
+    <a class="beta" href="beta.html">CLOSED BETA</a>
+    <nav aria-label="Site">
+      <a href="index.html" class="hide-s">Home</a>
+      <a href="como-funciona.html" class="hide-s">How it works</a>
+      <a href="guias.html">Guides</a>
+      <a href="planos.html" class="hide-xs">Plans</a>
+      <a href="feedback.html" class="hide-s">Feedback</a>
+      <a href="entrar.html" class="hide-xs">Sign in</a>
+      <label class="lang-pick" data-lang-pick><span aria-hidden="true">&#127760;</span><select aria-label="Language"></select></label>
+    </nav>
+  </div>
+</header>
+<main class="wrap terms">
+<p class="label">Terms and risks &middot; version 2026-10-08</p>
+<article data-only-lang="en" data-no-i18n lang="en">
+<h1>MAMMON CAPITAL — TERMS OF USE AND RISKS (closed beta, version 2026-10-08)</h1>
+<p>1. What Mammon Capital is. Mammon Capital is software. It runs AI agents that analyse markets and place orders in your own account at an exchange you connect (Binance, OKX or Bybit) or swap tokens from a Solana wallet created for the agents. Mammon Capital is not a brokerage, a bank, an investment fund or an investment adviser, and it does not hold your money.</p>
+<p>2. Real money on paid plans. On the PRO and MAX plans the agents start trading real money as soon as your exchange is connected and has a balance, inside the limits shown to you, which you can change. You can switch to training mode (practice money) at any time, and the agents then stop opening real trades. On the Free plan the agents only use practice money.</p>
+<p>3. No guaranteed results. There is no guarantee of profit, income or return. The agents can be wrong. Past results, including results in training mode, do not predict future results.</p>
+<p>4. You can lose money. Every real order can lose value. Crypto assets and tokenized stocks are volatile and can lose most or all of their value quickly. A tokenized stock is a token issued by a third party that follows a stock price; it is not the stock itself. Only use money you can afford to lose.</p>
+<p>5. Technology risks. Software can have defects; computers, internet connections, servers and phones can fail; data can arrive late or wrong. Exchanges recently added to Mammon (OKX and Bybit) are new in the app: the first real purchases on each are kept small on purpose.</p>
+<p>6. Market and liquidity risks. Prices can jump, gap or move against you before an order completes; some assets may become hard or impossible to sell at a fair price.</p>
+<p>7. Third-party risks. Binance, OKX, Bybit, the issuers of tokenized stocks, the Solana network, Jupiter, RPC providers, Cloudflare, Supabase and other services can be unavailable, change their rules or fail. Mammon Capital does not control them.</p>
+<p>8. Closed beta. This version is a beta used by a limited group to test the product, find problems and gather feedback before the public launch. Features may change, be limited or be switched off. Your participation can be suspended or ended by the administrator.</p>
+<p>9. Your controls. You set the limits (per order, total exposure, daily loss). You can pause the agents, switch to training or press Stop everything at any time. The Solana emergency lock blocks new swaps at once.</p>
+<p>10. Your keys. Your exchange key must not allow withdrawals or transfers; the app refuses keys that do. Keys and the agents&#x27; wallet are stored encrypted on your computer. Never share passwords, seed phrases or private keys with anyone, including support.</p>
+<p>11. Your data. Your account details, these acceptances and the tickets you send are stored to run the service and are never sold. Identity documents sent at sign-up are read once for the age check and are not kept.</p>
+<p>12. Your rights. Nothing in these terms takes away rights you have under the law of your country, including consumer-protection rights.</p>
+<p>By accepting you confirm that you are 18 or over and that you have read and understood these terms and risks. Your acceptance is recorded with the terms version, the date and time, and your account.</p>
+</article>
+<article data-only-lang="pt" data-no-i18n lang="pt-BR">
+<h1>MAMMON CAPITAL — TERMOS DE USO E RISCOS (beta fechado, versão 2026-10-08)</h1>
+<p>1. O que é o Mammon Capital. O Mammon Capital é um software. Ele usa agentes de IA que analisam o mercado e enviam ordens na sua própria conta, na corretora que você conectar (Binance, OKX ou Bybit), ou fazem swaps a partir de uma carteira Solana criada para os agentes. O Mammon Capital não é corretora, banco, fundo de investimento nem consultoria de investimentos, e não guarda o seu dinheiro.</p>
+<p>2. Dinheiro real nos planos pagos. Nos planos PRO e MAX os agentes começam a operar dinheiro real assim que a sua corretora estiver conectada e com saldo, dentro dos limites mostrados a você, que você pode mudar. Você pode passar para o modo treino (dinheiro fictício) quando quiser, e aí os agentes deixam de abrir operações reais. No plano Free os agentes usam apenas dinheiro fictício.</p>
+<p>3. Sem resultados garantidos. Não há garantia de lucro, renda ou retorno. Os agentes podem errar. Resultados passados, inclusive no modo treino, não garantem resultados futuros.</p>
+<p>4. Você pode perder dinheiro. Toda ordem real pode perder valor. Criptoativos e ações tokenizadas são voláteis e podem perder a maior parte ou todo o valor rapidamente. Uma ação tokenizada é um token emitido por terceiros que acompanha o preço de uma ação; não é a ação em si. Use apenas dinheiro que você pode perder.</p>
+<p>5. Riscos tecnológicos. O software pode ter defeitos; computadores, internet, servidores e celulares podem falhar; dados podem chegar atrasados ou errados. As corretoras adicionadas recentemente ao Mammon (OKX e Bybit) são novas no app: as primeiras compras reais em cada uma são mantidas pequenas de propósito.</p>
+<p>6. Riscos de mercado e de liquidez. O preço pode saltar ou se mover contra você antes de a ordem terminar; alguns ativos podem ficar difíceis ou impossíveis de vender a um preço justo.</p>
+<p>7. Riscos de terceiros. Binance, OKX, Bybit, os emissores das ações tokenizadas, a rede Solana, Jupiter, provedores de RPC, Cloudflare, Supabase e outros serviços podem ficar indisponíveis, mudar regras ou falhar. O Mammon Capital não os controla.</p>
+<p>8. Beta fechado. Esta versão é um beta usado por um grupo limitado para testar o produto, encontrar problemas e receber feedback antes do lançamento público. Funções podem mudar, ser limitadas ou desligadas. Sua participação pode ser suspensa ou encerrada pelo administrador.</p>
+<p>9. Seus controles. Você define os limites (por ordem, exposição total, perda diária). Você pode pausar os agentes, passar para o treino ou apertar Parar tudo a qualquer momento. A trava de emergência da Solana bloqueia novos swaps na hora.</p>
+<p>10. Suas chaves. A chave da sua corretora não pode permitir saques nem transferências; o app recusa chaves que permitem. Chaves e a carteira dos agentes ficam guardadas criptografadas no seu computador. Nunca compartilhe senhas, frases-semente ou chaves privadas com ninguém, inclusive com o suporte.</p>
+<p>11. Seus dados. Os dados da sua conta, estes aceites e os tickets que você envia são guardados para operar o serviço e nunca são vendidos. O documento de identidade enviado no cadastro é lido uma vez para a verificação de idade e não fica guardado.</p>
+<p>12. Seus direitos. Nada nestes termos retira direitos que você tem pela lei do seu país, inclusive direitos do consumidor.</p>
+<p>Ao aceitar, você confirma que tem 18 anos ou mais e que leu e entendeu estes termos e riscos. O aceite é registrado com a versão dos termos, a data e a hora e a sua conta.</p>
+</article>
+<p class="meta">This is a plain-language draft for the closed beta. It will be reviewed by a lawyer before a wide financial launch. The app shows this same text and records your acceptance before real money.</p>
+</main>
+<footer><div class="wrap"><p>Mammon Capital is software, not a brokerage, an investment adviser or a fund, and never holds customer money.</p></div></footer>
+<script src="locales/index.js" charset="utf-8"></script>
+<script src="locales/pt-BR.js" charset="utf-8"></script>
+<script src="i18n.js" charset="utf-8"></script>
+</body>
+</html>

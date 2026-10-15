@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mammon Capital Guides</title>
+<meta name="description" content="The Mammon Capital Guides Center: first steps, Web, Windows, Android, iPhone, Binance, Solana, agents, safety and how Mammon updates itself.">
+<link rel="icon" type="image/png" href="media/favicon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Archivo:wdth,wght@62..125,300..700&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+:root { color-scheme: dark; --void: #070605; --ink: #0e0b09; --ink-2: #15110d; --bone: #efe6d3; --ash: #9b9081; --smoke: #6b6257;
+  --line: rgba(239,230,211,.12); --gold: #e9b44c; --gold-hi: #ffd98a; --blood: #c41e2a; --blood-hi: #ff4752; --gain: #41d98a;
+  --display: "Bodoni Moda", Georgia, serif; --sans: "Archivo", "Helvetica Neue", Arial, sans-serif; --mono: "Geist Mono", ui-monospace, Consolas, monospace; }
+* { box-sizing: border-box; }
+html { background: var(--void); scroll-behavior: smooth; scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 84px); }
+body { margin: 0; background: var(--void); color: var(--bone); font: 400 16px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; height: auto; }
+a { color: var(--gold-hi); }
+.wrap { max-width: 1100px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 40px); }
+header.top { position: sticky; top: 0; z-index: 10; background: rgba(7,6,5,.86); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px); }
+header.top .wrap { display: flex; align-items: center; gap: 12px; height: 64px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--bone); font: 500 1.25rem var(--display); }
+.brand img { width: 30px; height: 30px; }
+.beta { font: 600 .66rem/1 var(--mono); letter-spacing: .08em; color: #1a1004; background: linear-gradient(180deg, var(--gold-hi), var(--gold)); padding: 6px 9px; border-radius: 999px; white-space: nowrap; text-decoration: none; }
+header.top nav { margin-left: auto; display: flex; gap: 4px; align-items: center; }
+header.top nav a { color: var(--ash); text-decoration: none; font-size: .9rem; padding: 8px 11px; border-radius: 999px; white-space: nowrap; }
+header.top nav a:hover, header.top nav a[aria-current] { color: var(--bone); background: rgba(239,230,211,.06); }
+.lang-pick { display: inline-flex; align-items: center; gap: 6px; color: var(--ash); font-size: .85rem; }
+.lang-pick select { background: transparent; color: var(--bone); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; font: 500 .82rem var(--sans); }
+.lang-pick option { background: #120e0a; }
+.hero { padding-block: 56px 20px; }
+.label { font: 600 .72rem var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+h1 { font: 400 clamp(2.4rem, 1.4rem + 4vw, 4.2rem)/1 var(--display); margin: 12px 0 14px; text-wrap: balance; }
+h2 { font: 400 clamp(1.8rem, 1.2rem + 2vw, 2.6rem)/1.05 var(--display); margin: 0; text-wrap: balance; }
+h3 { font: 500 1.35rem/1.15 var(--display); margin: 0; }
+.lede { color: var(--ash); max-width: 62ch; font-size: 1.1rem; margin: 0; }
+.cats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+.cats button { font: 500 .9rem var(--sans); color: var(--ash); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer; }
+.cats button[aria-pressed="true"] { color: #1a1004; background: linear-gradient(180deg, var(--gold-hi), var(--gold)); border-color: transparent; }
+.cats button:hover { color: var(--bone); border-color: rgba(233,180,76,.5); }
+.cats button[aria-pressed="true"]:hover { color: #1a1004; }
+.howto { margin-top: 40px; padding: 28px; border: 1px solid rgba(233,180,76,.4); border-radius: 18px; background: radial-gradient(70% 90% at 90% 0%, rgba(196,30,42,.14), transparent 70%), linear-gradient(160deg, #17110a, var(--ink)); }
+.plats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+.plats a { display: grid; gap: 6px; align-content: start; padding: 16px; border: 1px solid var(--line); border-radius: 14px; text-decoration: none; color: var(--bone); background: rgba(7,6,5,.5); }
+.plats a:hover { border-color: rgba(233,180,76,.5); }
+.plats small { color: var(--ash); }
+.plats .st { font: 600 .66rem var(--mono); letter-spacing: .08em; color: var(--gain); }
+.plats .st.web { color: var(--gold); }
+.guide { padding-block: 48px; border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 36px; align-items: start; }
+.guide[hidden] { display: none; }
+.guide h3 { margin-top: 22px; }
+.guide ol, .guide ul { margin: 12px 0 0; padding-left: 22px; display: grid; gap: 8px; }
+.guide li::marker { color: var(--gold); font-weight: 600; }
+.guide p { color: var(--ash); }
+.warn { border: 1px solid rgba(255,71,82,.45); background: rgba(196,30,42,.08); border-radius: 12px; padding: 12px 14px; color: #ffc9cd; margin-top: 16px; font-size: .95rem; }
+.ok { border: 1px solid rgba(65,217,138,.4); background: rgba(65,217,138,.06); border-radius: 12px; padding: 12px 14px; color: #c9f5dc; margin-top: 16px; font-size: .95rem; }
+figure { margin: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--ink); }
+figure + figure { margin-top: 14px; }
+figcaption { padding: 10px 14px; color: var(--ash); font-size: .88rem; }
+.lang-note { display: block; padding: 0 14px 10px; color: var(--gold); font-size: .8rem; }
+code { font-family: var(--mono); font-size: .9em; background: rgba(239,230,211,.06); padding: 1px 6px; border-radius: 6px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 20px; border-radius: 999px; text-decoration: none; font-weight: 600; color: #1a1004; background: linear-gradient(180deg, var(--gold-hi), var(--gold)); margin-top: 18px; }
+.btn.line { color: var(--bone); background: none; border: 1px solid var(--line); }
+.steps4 { list-style: none; padding: 0 !important; display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px !important; counter-reset: u; }
+.steps4 li { padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(160deg, var(--ink-2), var(--ink)); display: grid; gap: 4px; }
+.steps4 li::before { counter-increment: u; content: counter(u); width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--gold); color: var(--gold); display: grid; place-items: center; font: 500 .75rem var(--mono); }
+.steps4 span { color: var(--ash); font-size: .88rem; }
+.tag { display: inline-block; font: 600 .66rem var(--mono); letter-spacing: .08em; color: var(--gold); border: 1px solid rgba(233,180,76,.45); border-radius: 999px; padding: 3px 8px; margin-right: 6px; }
+.empty { color: var(--ash); padding-block: 40px; }
+footer { border-top: 1px solid var(--line); padding-block: 32px calc(env(safe-area-inset-bottom, 0px) + 32px); color: var(--smoke); font-size: .85rem; }
+:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 3px; border-radius: 6px; }
+@media (max-width: 960px) { .plats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 860px) { .guide { grid-template-columns: 1fr; gap: 22px; } header.top nav a.hide-s { display: none; } .steps4 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .plats, .steps4 { grid-template-columns: 1fr; } header.top nav { gap: 0; } header.top nav a.hide-xs { display: none; } .howto { padding: 20px; } header.top .beta { display: none; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="media/seal-128.png" alt="" width="30" height="30">Mammon</a>
+    <a class="beta" href="beta.html">CLOSED BETA</a>
+    <nav aria-label="Site">
+      <a href="index.html" class="hide-s">Home</a>
+      <a href="como-funciona.html" class="hide-s">How it works</a>
+      <a href="guias.html" aria-current="page">Guides</a>
+      <a href="planos.html" class="hide-xs">Plans</a>
+      <a href="feedback.html" class="hide-s">Feedback</a>
+      <a href="entrar.html" class="hide-xs">Sign in</a>
+      <label class="lang-pick" data-lang-pick><span aria-hidden="true">&#127760;</span><select aria-label="Language"></select></label>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="label">Guides Center &middot; version 1.2.0</p>
+    <h1>Every guide, in one place.</h1>
+    <p class="lede">Install, set up, update and use Mammon Capital safely, on every platform. The same steps the app follows in <b>Step by step</b>. Start in training; real money only when you decide.</p>
+    <div class="cats" role="group" aria-label="Categories">
+      <button type="button" aria-pressed="true" data-cat="all">All</button>
+      <button type="button" aria-pressed="false" data-cat="first">First steps</button>
+      <button type="button" aria-pressed="false" data-cat="web">Web</button>
+      <button type="button" aria-pressed="false" data-cat="windows">Windows</button>
+      <button type="button" aria-pressed="false" data-cat="android">Android</button>
+      <button type="button" aria-pressed="false" data-cat="iphone">iPhone</button>
+      <button type="button" aria-pressed="false" data-cat="binance">Binance</button>
+      <button type="button" aria-pressed="false" data-cat="solana">Solana</button>
+      <button type="button" aria-pressed="false" data-cat="agents">Agents</button>
+      <button type="button" aria-pressed="false" data-cat="security">Security</button>
+      <button type="button" aria-pressed="false" data-cat="updates">Updates</button>
+    </div>
+
+    <div class="howto" id="how-to-use">
+      <p class="label">How to use Mammon</p>
+      <h2>Pick where you will use it.</h2>
+      <div class="plats">
+        <a href="#web"><span class="st">AVAILABLE</span><b>Web</b><small>Any browser, through the Windows app on your computer.</small></a>
+        <a href="#windows"><span class="st">AVAILABLE</span><b>Windows</b><small>The court itself: install it first.</small></a>
+        <a href="#android"><span class="st">AVAILABLE</span><b>Android</b><small>The app for your phone, outside Google Play for now.</small></a>
+        <a href="#iphone"><span class="st web">WEB APP</span><b>iPhone / iOS</b><small>The web app on the Home Screen. No App Store version.</small></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="guide" id="first-steps" data-cat="first" aria-labelledby="g-first">
+    <div>
+      <p class="label">First steps</p>
+      <h2 id="g-first">Create your account, sign in, set up your profile</h2>
+      <h3>Create the account</h3>
+      <ol>
+        <li>During the closed beta, accounts are created only with an <b>invited e-mail</b>.</li>
+        <li>In the app, choose <b>Create account</b>, type your details and send a photo of your ID. It is read once to confirm you are 18 or over and is not kept.</li>
+        <li>Choose a strong password: at least 10 characters with upper case, lower case and a number.</li>
+      </ol>
+      <h3>Sign in</h3>
+      <ol>
+        <li>Open the Windows app and sign in. The <b>first account</b> that signs in on a computer becomes the owner of that Mammon Capital.</li>
+        <li>Use the same account on the phone and in the web app.</li>
+      </ol>
+      <h3>Your profile</h3>
+      <ol>
+        <li>Settings &rarr; Profile: photo, name in the app and a short bio. Your full name, birthday and phone stay private.</li>
+        <li>Choose the language in the top bar: Português or English. The choice is remembered.</li>
+      </ol>
+      <p class="ok">Everything starts in <b>training mode</b>, with US$ 1,000 of practice money on real market prices.</p>
+    </div>
+    <div>
+      <figure><img src="media/shot-setup.webp" alt="The first-run setup of the app" loading="lazy" width="1200" height="750"><figcaption>The first run: training first, limits yours, a stop always at hand.</figcaption></figure>
+      <figure><img src="media/shot-dashboard.webp" data-src-pt="media/shot-dashboard-pt.webp" alt="The dashboard in training mode" loading="lazy" width="1200" height="750"><figcaption>The dashboard says plainly whether the agents are training or using real money.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="guide" id="web" data-cat="web" aria-labelledby="g-web">
+    <div>
+      <p class="label">Web</p>
+      <h2 id="g-web">Use Mammon in the browser</h2>
+      <h3>Access</h3>
+      <ol>
+        <li>The web app comes with the Windows app: with it open, go to <code>http://127.0.0.1:8000/app</code> on the same computer.</li>
+        <li>From another device: on the computer, <b>Settings &rarr; Phone &rarr; Reach it from anywhere</b>, then open the link or scan the code.</li>
+        <li>Sign in with the same Mammon account.</li>
+      </ol>
+      <h3>Updates</h3>
+      <p>When the computer gets a new version, the web app shows <b>New update available</b>; <b>Update now</b> loads the new screens. Nothing to download.</p>
+      <h3>Common problems</h3>
+      <ul>
+        <li><b>It does not open:</b> the computer must be on, with Mammon Capital open.</li>
+        <li><b>The link stopped working:</b> the link to reach it from anywhere changes when the computer restarts. Open Settings &rarr; Phone again for the new one.</li>
+      </ul>
+    </div>
+    <div><figure><img src="media/shot-wallet.webp" data-src-pt="media/shot-wallet-pt.webp" alt="My wallet: what the agents hold and the cash available" loading="lazy" width="1200" height="750"><figcaption>The same screens as on the computer.</figcaption></figure></div>
+  </section>
+
+  <section class="guide" id="windows" data-cat="windows" aria-labelledby="g-win">
+    <div>
+      <p class="label">Windows</p>
+      <h2 id="g-win">Install, set up and update on Windows</h2>
+      <h3>Install</h3>
+      <ol>
+        <li>Download the Windows zip from the website and extract it to a fixed folder, for example Documents\Mammon Capital.</li>
+        <li>Open <b>Abrir Mammon Capital</b>. Windows may warn that the app is new: <b>More info &rarr; Run anyway</b>.</li>
+        <li>Requirements: Windows 10 or 11, 64-bit.</li>
+      </ol>
+      <h3>Set up</h3>
+      <p>Open <b>Step by step</b>: choose Binance or Solana, connect, set your limits, watch the training and put it on your phone. A tick marks each step done.</p>
+      <h3>Update</h3>
+      <p>The app checks for new versions on its own. See <a href="#updates">How Mammon updates</a>.</p>
+      <h3>Common problems</h3>
+      <ul>
+        <li><b>Windows blocked the app:</b> More info &rarr; Run anyway. The app is new and not yet signed with a commercial certificate.</li>
+        <li><b>Binance refuses the key:</b> your internet address changed; add the new one to the key's trusted IPs (the app shows it).</li>
+        <li><b>The phone cannot connect:</b> keep the computer on and the app open; turn on Reach it from anywhere.</li>
+      </ul>
+    </div>
+    <div>
+      <figure><img src="media/shot-hall-crop.webp" data-src-pt="media/shot-hall-crop-pt.webp" alt="The court's hall in 3D" loading="lazy" width="1200" height="650"><figcaption>The court's hall on Windows: every agent at work, live.</figcaption></figure>
+      <a class="btn" href="entrar.html#download">Downloads</a>
+    </div>
+  </section>
+
+  <section class="guide" id="android" data-cat="android" aria-labelledby="g-and">
+    <div>
+      <p class="label">Android</p>
+      <h2 id="g-and">Install, set up and update on Android</h2>
+      <h3>Install</h3>
+      <ol>
+        <li>On the phone, download the APK from the website.</li>
+        <li>When Android asks, allow your browser to install apps, then tap <b>Install</b>. Android 7 or newer, 64-bit phones.</li>
+      </ol>
+      <h3>Set up</h3>
+      <ol>
+        <li>Sign in with the same Mammon account.</li>
+        <li>On the computer, <b>Settings &rarr; Phone &rarr; Reach it from anywhere</b>, and scan the code with the phone. It works on 4G or any Wi-Fi; when the computer restarts, the phone finds it again by itself.</li>
+      </ol>
+      <h3>Update</h3>
+      <p>The app shows <b>New update available</b>. <b>Update now</b> downloads the new version from the official link; Android installs it only if it is signed by the same developer, never an older version, and your data stays.</p>
+      <h3>Common problems</h3>
+      <ul>
+        <li><b>The installer is blocked:</b> allow the browser in Settings &rarr; Apps &rarr; Install unknown apps.</li>
+        <li><b>Google Play:</b> the app is not there yet. When it is, updates will come from the Play Store.</li>
+      </ul>
+    </div>
+    <div><figure><img src="media/shot-guide-solana-live.webp" alt="Step by step: the steps for the phone and real money" loading="lazy" width="1200" height="750"><figcaption>Step by step marks the phone step as done once it is connected.</figcaption></figure></div>
+  </section>
+
+  <section class="guide" id="iphone" data-cat="iphone" aria-labelledby="g-ios">
+    <div>
+      <p class="label">iPhone / iOS</p>
+      <h2 id="g-ios">Use Mammon on the iPhone</h2>
+      <p class="warn">There is <b>no App Store version</b> yet. On the iPhone you use the web app, served by your computer.</p>
+      <h3>Install the web app</h3>
+      <ol>
+        <li>On the computer, <b>Settings &rarr; Phone &rarr; Reach it from anywhere</b>, and open the link on the iPhone in <b>Safari</b>.</li>
+        <li>Tap <b>Share &rarr; Add to Home Screen</b>. Mammon opens full screen, with its own icon.</li>
+        <li>Sign in with the same Mammon account.</li>
+      </ol>
+      <h3>Update</h3>
+      <p>It updates with the computer: when there is a new version, the web app shows <b>New update available</b> and <b>Update now</b> loads it.</p>
+      <h3>Limits today</h3>
+      <ul>
+        <li>The computer must be on, with Mammon Capital open.</li>
+        <li>The link changes when the computer restarts: the Home Screen icon then needs the new link from Settings &rarr; Phone.</li>
+      </ul>
+    </div>
+    <div><figure><img src="media/shot-results.webp" data-src-pt="media/shot-results-pt.webp" alt="Results: what the court made or lost, trade by trade" loading="lazy" width="1200" height="750"><figcaption>The same account and the same court, in Safari.</figcaption></figure></div>
+  </section>
+
+  <section class="guide" id="binance" data-cat="binance" aria-labelledby="g-bin">
+    <div>
+      <p class="label">Binance</p>
+      <h2 id="g-bin">Connect Binance with a trading-only key</h2>
+      <ol>
+        <li>Sign in at <b>binance.com</b> or in the Binance app. Finish the identity check first if your account is new.</li>
+        <li>Go to <b>Profile &rarr; API Management &rarr; Create API</b>, choose <b>System generated</b> and name it <code>Mammon</code>.</li>
+        <li><b>Permissions:</b> in Edit restrictions tick <b>Enable Reading</b> and <b>Enable Spot &amp; Margin Trading</b>. Nothing else.</li>
+        <li><b>Security:</b> choose <b>Restrict access to trusted IPs only</b> and add the address the app shows you.</li>
+        <li>Copy the <b>API Key</b> and the <b>Secret Key</b> (the Secret shows only once) and paste them in the app. The key is tested at once and stored encrypted on your computer.</li>
+      </ol>
+      <p class="warn"><b>Never tick withdrawals.</b> The app refuses any key that can withdraw, and so should you.</p>
+    </div>
+    <div>
+      <figure><img src="media/shot-setup-binance.webp" alt="The app's setup screen for the Binance key, with the four steps and the two fields" loading="lazy" width="1200" height="750"><figcaption>The setup screen in the app. (The internet address is blurred here.)</figcaption></figure>
+      <figure><img src="media/shot-guide-binance.webp" alt="Step by step with Binance chosen: the key step open, with a drawing of what to tick" loading="lazy" width="1200" height="750"><figcaption>Step by step shows a drawing of what to tick and what never to tick.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="guide" id="solana" data-cat="solana" aria-labelledby="g-sol">
+    <div>
+      <p class="label">Solana</p>
+      <h2 id="g-sol">Connect Solana: the agents' wallet</h2>
+      <h3>Set up</h3>
+      <ol>
+        <li>In <b>Step by step</b>, choose <b>Solana</b> as the place where the agents trade.</li>
+        <li>Tap <b>Create the agents' wallet</b>. It is created on your computer; its key is stored encrypted and never typed anywhere.</li>
+        <li>From your own wallet (Phantom, Solflare) or an exchange, send <b>USDC</b> to trade with and about <b>0.05 SOL</b> for network fees to the address shown.</li>
+        <li>Optional: add your main wallet's public address to see its balance. It is only read, never touched.</li>
+      </ol>
+      <h3>Operation</h3>
+      <ul>
+        <li>The agents trade the seven core coins plus the verified, liquid tokens found by the daily discovery.</li>
+        <li>Every swap is quoted, checked, signed, simulated and sent, and counted only when the blockchain finalizes it.</li>
+        <li>The first three real swaps are capped at US$ 5 each.</li>
+        <li>To take the money back: <b>Export the wallet key</b> (only on the computer itself, with real money off, typing EXPORT) and open it in Phantom.</li>
+      </ul>
+      <p class="warn"><b>Never paste a secret phrase or a private key</b> into anything, Mammon included. The app and support never ask for yours.</p>
+    </div>
+    <div>
+      <figure><img src="media/shot-guide-solana-wallet.webp" alt="Step by step with Solana: the agents' wallet created, with its address" loading="lazy" width="1200" height="750"><figcaption>Step by step on Solana: the agents' wallet, created and ready to fund.</figcaption></figure>
+      <figure><img src="media/shot-guide-solana-venue.webp" alt="Choosing between Binance and Solana" loading="lazy" width="1200" height="750"><figcaption>Binance or Solana: you can change it later, never with real money on.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="guide" id="agents" data-cat="agents" aria-labelledby="g-agents">
+    <div>
+      <p class="label">Agents</p>
+      <h2 id="g-agents">Create, train, configure and limit the agents</h2>
+      <h3>Create</h3>
+      <p>The court starts with its agents already at work. In <b>Hire</b> you can add new ones; the court also copies winners into new seats and removes the ones that keep losing.</p>
+      <h3>Train</h3>
+      <ol>
+        <li>Every account starts with <b>US$ 1,000 of practice money</b>, on real market prices.</li>
+        <li>Open <b>The court's hall</b> to see who is working and what each agent is doing.</li>
+        <li>Check <b>Results</b>: what the training made or lost, with every trade explained. Give it a few days.</li>
+      </ol>
+      <h3>Configure and limit</h3>
+      <ul>
+        <li>Your limits apply to every agent at once: largest order, maximum exposure and maximum loss per day.</li>
+        <li>Pick a risk profile: <b>Conservative</b> is recommended to start.</li>
+        <li>No plan caps the amount the agents operate: the ceiling is the one you set in your own limits.</li>
+      </ul>
+    </div>
+    <div>
+      <figure><img src="media/shot-hall-crop.webp" data-src-pt="media/shot-hall-crop-pt.webp" alt="The court's hall in 3D" loading="lazy" width="1200" height="650"><figcaption>The court's hall: every agent at work, live.</figcaption></figure>
+      <figure><img src="media/shot-results.webp" data-src-pt="media/shot-results-pt.webp" alt="Results: what the court made or lost, trade by trade" loading="lazy" width="1200" height="750"><figcaption>Results: every trade explained, who voted for it and how it ended.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="guide" id="security" data-cat="security" aria-labelledby="g-sec">
+    <div>
+      <p class="label">Security</p>
+      <h2 id="g-sec">Exposure, daily loss, slippage, emergency and Stop everything</h2>
+      <ul>
+        <li><b>Exposure:</b> the most the agents may have invested at once. Start small.</li>
+        <li><b>Daily loss:</b> when reached, nothing new opens until tomorrow.</li>
+        <li><b>Slippage:</b> on Solana every swap is refused above 1% slippage, above 1% price impact or 2% away from the market price.</li>
+        <li><b>Emergency:</b> the Solana emergency lock blocks new trades at once; selling and stops keep working.</li>
+        <li><b>Stop everything:</b> top right, on the computer and on the phone, sells what the agents hold and stops them.</li>
+        <li><b>Terms:</b> real money turns on only after you accept the terms and risks, with a typed confirmation.</li>
+      </ul>
+      <p class="warn">Investing involves risk. Only use money you can afford to lose. Past or simulated results do not promise future ones.</p>
+    </div>
+    <div>
+      <figure><img src="media/shot-risk.webp" data-src-pt="media/shot-risk-pt.webp" alt="The risk screen with exposure, drawdown and limits" loading="lazy" width="1200" height="750"><figcaption>The risk screen: how close each limit is, live.</figcaption></figure>
+      <figure><img src="media/shot-guide-solana-live.webp" alt="Turning on real money on Solana, with the emergency lock" loading="lazy" width="1200" height="750"><figcaption>Real money on Solana: the emergency lock and the swap log.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="guide" id="updates" data-cat="updates" aria-labelledby="g-upd">
+    <div>
+      <p class="label">Updates</p>
+      <h2 id="g-upd">How Mammon updates itself</h2>
+      <ol class="steps4"><li><b>New version</b><span>published and signed by the Mammon team</span></li><li><b>Notice</b><span>New update available, current and new version</span></li><li><b>Update</b><span>Update now, or Later</span></li><li><b>Done</b><span>Mammon opens again, settings kept</span></li></ol>
+      <p>You normally never come back to the website to download again.</p>
+      <ul>
+        <li><b>Windows:</b> the package is downloaded over HTTPS and accepted only if its signature and SHA-256 match; an interrupted download resumes. The previous version is kept, and if the new one does not start, it comes back by itself. Your settings, keys and history are never touched.</li>
+        <li><b>Android:</b> the new APK comes from the official link and Android installs it only if it is signed by the same developer.</li>
+        <li><b>Web and iPhone:</b> the new screens load with Update now.</li>
+        <li><b>Required updates:</b> a security fix or a critical problem may make an update required: then there is no Later.</li>
+        <li><b>No downgrades:</b> an older version is never offered.</li>
+      </ul>
+      <p class="ok">Version 1.1.0 is the first that updates itself. If you have 1.0.2, download 1.1.0 once more from the website.</p>
+    </div>
+    <div><figure><img src="media/shot-update-en.webp" data-src-pt="media/shot-update-pt.webp" alt="The New update available notice, with the current and the new version and the Update now and Later buttons" loading="lazy" width="1200" height="750"><figcaption>The notice in the app.</figcaption></figure></div>
+  </section>
+
+  <p class="empty" id="none" hidden>No guides in this category yet.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a class="beta" href="beta.html">CLOSED BETA</a> Mammon Capital is currently in Closed Beta, with up to 50 participants. <a href="beta.html">About the beta</a> &middot; <a href="termos.html">Terms and risks</a> &middot; <a href="feedback.html">Feedback</a>.</p>
+    <p>Trading cryptocurrency involves substantial risk of loss. Mammon Capital is software, not a brokerage, an investment adviser or a fund, and never holds customer money.</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var btns = document.querySelectorAll(".cats button"), guides = document.querySelectorAll(".guide"), none = document.getElementById("none");
+  function show(cat) {
+    btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.cat === cat)); });
+    var n = 0;
+    guides.forEach(function (g) { var on = cat === "all" || g.dataset.cat === cat; g.hidden = !on; if (on) n++; });
+    none.hidden = n > 0;
+  }
+  btns.forEach(function (b) { b.addEventListener("click", function () { show(b.dataset.cat); }); });
+  // a link to one guide (guias.html#solana) shows it even when another category was picked
+  function fromHash() { var g = location.hash && document.querySelector(".guide" + location.hash); if (g && g.hidden) show("all"); }
+  addEventListener("hashchange", fromHash);
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) { a.addEventListener("click", function () { var g = document.querySelector(".guide" + a.getAttribute("href")); if (g && g.hidden) show("all"); }); });
+})();
+</script>
+<script src="locales/index.js" charset="utf-8"></script>
+<script src="locales/pt-BR.js" charset="utf-8"></script>
+<script src="i18n.js" charset="utf-8"></script>
+</body>
+</html>

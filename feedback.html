@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" data-page="feedback">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mammon feedback and support</title>
+<meta name="description" content="Report a problem or send a suggestion, with photos, from the site or from inside the app; answers to common questions.">
+<link rel="icon" type="image/png" href="media/favicon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Archivo:wdth,wght@62..125,300..800&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="cursor" aria-hidden="true"></div><div class="cursor-dot" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Mammon Capital, home"><img src="media/seal-128.png" alt="" width="34" height="34">Mammon</a>
+    <nav class="nav-links" aria-label="Pages">
+      <span class="nav-pill" aria-hidden="true"></span>
+      <a href="index.html">Home</a>
+      <a href="como-funciona.html">How it works</a>
+      <a href="o-app.html">The app</a>
+      <a href="guias.html" class="guides-link">Guides</a>
+      <a href="planos.html">Plans</a>
+      <a href="beta.html">Closed beta</a>
+      <a href="feedback.html" aria-current="page">Feedback</a>
+      <a href="entrar.html">Sign in</a>
+    </nav>
+    <a class="beta-pill" href="beta.html" aria-label="Closed beta: up to 50 participants">CLOSED BETA</a>
+    <label class="lang-pick" data-lang-pick><span aria-hidden="true">&#127760;</span><select aria-label="Language"></select></label>
+    <a class="btn gold nav-cta" href="entrar.html#download" data-magnetic><span class="magnet">Download</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheetMenu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+  <div class="nav-progress" aria-hidden="true"></div>
+</header>
+
+<div class="sheet-menu" id="sheetMenu" aria-hidden="true">
+      <a href="index.html">Home</a>
+      <a href="como-funciona.html">How it works</a>
+      <a href="o-app.html">The app</a>
+      <a href="guias.html" class="guides-link">Guides</a>
+      <a href="planos.html">Plans</a>
+      <a href="beta.html">Closed beta</a>
+      <a href="feedback.html" aria-current="page">Feedback</a>
+      <a href="entrar.html">Sign in</a>
+  <div class="foot"><span class="beta-pill" style="align-self:flex-start">CLOSED BETA &middot; up to 50 participants</span><label class="lang-pick" data-lang-pick><span aria-hidden="true">&#127760;</span><select aria-label="Language"></select></label><p class="mono dim">Training mode first. Real money only when you say so.</p></div>
+</div>
+
+<main id="main">
+  <section class="sec" id="feedback" aria-labelledby="feedbackTitle">
+    <div class="wrap feedback">
+      <div>
+        <p class="label gold">Feedback &amp; support</p>
+        <h2 id="feedbackTitle" data-split>Found a problem? Tell the court.</h2>
+        <p class="lede">Inside the app, open <b>Help &amp; Feedback</b>: report a problem, send a suggestion, talk to support or open the guides. Every message becomes a ticket with a number you can follow.</p>
+        <ul class="fb-points">
+          <li><b>Type and severity.</b> Bug, problem, suggestion, question, security or other; low, medium, high or critical.</li>
+          <li><b>Version and platform filled in for you.</b> An optional technical diagnostic helps the team reproduce it, and you see exactly what goes before sending.</li>
+          <li><b>Security and critical first.</b> Those tickets enter the queue as priority.</li>
+          <li><b>Photos.</b> Attach up to 3 screenshots to a ticket.</li>
+          <li><b>Never send secrets.</b> No password, seed phrase, private key, API key or token, ever. Support will never ask, and anything that looks like one is removed before the ticket is saved.</li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="media/shot-feedback-en.webp" data-src-pt="media/shot-feedback-pt.webp" alt="Help and Feedback in the app: the four entries, the form and my tickets" loading="lazy" width="1200" height="750"><figcaption>Help &amp; Feedback, in the app on Windows. Also on Android and in the web app.</figcaption></figure>
+    </div>
+  </section>
+  <section class="sec" id="send-feedback" aria-labelledby="sendTitle">
+    <div class="wrap sf">
+      <div class="sf-intro">
+        <p class="label gold">Send it from here</p>
+        <h2 id="sendTitle" data-split>No account needed.</h2>
+        <p class="lede">Write what happened or what you would like to see. Add screenshots if they help, and an e-mail if you want an answer. It goes to the same queue as the tickets from the app.</p>
+        <p class="sf-warn"><b>Never write passwords, seed phrases, private keys, API keys or tokens.</b> Cover keys, wallet addresses and balances in your screenshots.</p>
+      </div>
+      <form class="sf-form" id="sfForm" method="post" action="#send-feedback" novalidate>
+        <fieldset class="sf-kinds"><legend>What is it about?</legend>
+          <label><input type="radio" name="kind" value="bug" checked><span>A problem</span></label>
+          <label><input type="radio" name="kind" value="suggestion"><span>A suggestion</span></label>
+          <label><input type="radio" name="kind" value="question"><span>A question</span></label>
+          <label><input type="radio" name="kind" value="other"><span>Something else</span></label>
+        </fieldset>
+        <label class="sf-field">Title<input name="title" maxlength="140" required autocomplete="off" placeholder="In a few words"></label>
+        <label class="sf-field">Message<textarea name="description" rows="6" maxlength="5000" required placeholder="What happened, what you expected, and the steps to see it again"></textarea></label>
+        <label class="sf-field">E-mail for the answer <small>(optional)</small><input name="email" type="email" maxlength="200" autocomplete="email" placeholder="you@example.com"></label>
+        <label class="sf-hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+        <div class="sf-photos">
+          <label class="btn line sf-pick"><span>Add photos</span><input type="file" id="sfPhotos" accept="image/jpeg,image/png,image/webp" multiple></label>
+          <span class="sf-hint">Up to 3 screenshots.</span>
+          <div class="sf-thumbs" id="sfThumbs"></div>
+        </div>
+        <p class="sf-msg" id="sfMsg" role="status" aria-live="polite"></p>
+        <div class="sf-actions"><button class="btn gold" type="submit" id="sfSend">Send message</button><button class="btn line" type="button" id="sfCopy" hidden>Copy message</button></div>
+      </form>
+    </div>
+  </section>
+  <section class="sec faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div><p class="label gold">Questions</p><h2 id="faqTitle" data-split style="margin-top:1rem">Before you start.</h2></div>
+      <div class="qas">
+        <div class="qa"><button type="button" aria-expanded="false" id="q1" aria-controls="a1">Will I make money?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p>Nobody can promise that. Crypto is volatile and any strategy can lose money. Mammon is software that trades for you inside limits you choose. Start in training mode, and only go live with money you can afford to lose.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q2" aria-controls="a2">Can you touch my funds?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a2" role="region" aria-labelledby="q2"><div><p>No. On Binance you create an API key with withdrawals switched off: it can place trades and read balances, nothing else. On Solana the agents trade from their own wallet, created on your computer, holding only what you send it; you can export it to Phantom and take the money back at any time.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q3" aria-controls="a3">Do I need trading experience?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a3" role="region" aria-labelledby="q3"><div><p>No. Every screen is explained in plain language, and training mode lets you watch the court with practice money for as long as you want.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q4" aria-controls="a4">What does it trade?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a4" role="region" aria-labelledby="q4"><div><p>On Binance, liquid spot pairs against USDT such as BTC, ETH, SOL and XRP. On Solana, SPL tokens against USDC through Jupiter: seven core coins plus the verified, liquid tokens found by the daily discovery (20 today).</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q5" aria-controls="a5">Which languages?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a5" role="region" aria-labelledby="q5"><div><p>The app and this website work in English and Portuguese. Pick the language in the top bar; the choice is remembered. Spanish and other languages are planned.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q10" aria-controls="a10">What is the closed beta?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a10" role="region" aria-labelledby="q10"><div><p>Mammon Capital is currently in Closed Beta: a limited group, up to 50 participants opened in stages, tests the product, finds problems and gives feedback before the public launch. Accounts are created by invitation. Nothing is charged during the beta.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q11" aria-controls="a11">What happens if something goes wrong?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a11" role="region" aria-labelledby="q11"><div><p>Stop everything sells what the agents hold and stops them, from your computer or phone. On Solana the emergency lock blocks new trades at once, and a swap that fails or expires on the network is never counted.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q12" aria-controls="a12">Do I have to download every new version?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a12" role="region" aria-labelledby="q12"><div><p>No. From version 1.1.0, Mammon tells you when a new version exists and installs it when you tap Update now, checking its signature first. Your settings, keys and history stay. If something fails, Windows goes back to the previous version by itself.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q6" aria-controls="a6">How is it paid, and how do I cancel?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a6" role="region" aria-labelledby="q6"><div><p>Nothing is charged during the closed beta. After it, PRO and MAX are billed monthly in US dollars; cancelling keeps access until the end of the paid month, then the app goes back to training mode. Selling and stops always keep working.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q7" aria-controls="a7">Why do you ask for my ID?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a7" role="region" aria-labelledby="q7"><div><p>Mammon Capital and its Social area are for adults only. Your ID is read automatically once, to confirm you are 18 or older and that the name and birth date match what you typed. The image is not stored; we keep only the result.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q8" aria-controls="a8">Do skins change how the agents trade?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a8" role="region" aria-labelledby="q8"><div><p>No. Offices and skins only change how the app looks. The court trades the same way in every one of them.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" id="q9" aria-controls="a9">How do I pay for the Shop?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a9" role="region" aria-labelledby="q9"><div><p>Shop payments are not open yet: during the beta you can preview everything. When they open, items are paid once, in US dollars, on the payment processor's own page; Mammon Capital never sees your card.</p></div></div></div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Mammon Capital, home"><img src="media/seal-128.png" alt="" width="34" height="34">Mammon</a>
+    <div class="legal">
+      <p>Footage and the live panels on this page come from the app's training mode, which uses simulated prices and practice money. Figures shown are illustrative and are not a record of real trading results.</p>
+      <p>Trading cryptocurrency involves substantial risk of loss. Simulated or past performance does not guarantee future results. Mammon Capital is software, not an investment adviser or a fund, and never holds customer money.</p>
+      <p><a class="beta-pill" href="beta.html">CLOSED BETA</a> Version 1.2.0 &middot; <a href="guias.html">Guides</a> &middot; <a href="termos.html">Terms and risks</a> &middot; <a href="#feedback">Feedback</a> &middot; &copy; 2026 Mammon Capital</p>
+    </div>
+  </div>
+</footer>
+
+<div class="veil" id="veil"></div>
+<div class="dialog" id="dialog" role="dialog" aria-modal="true" aria-labelledby="dlgTitle" aria-hidden="true">
+  <h3 id="dlgTitle">Billing opens after the closed beta</h3>
+  <p id="dlgText">During the closed beta the plan comes with your invitation and nothing is charged. PRO and MAX will be billed monthly in US dollars after the beta.</p>
+  <div class="row"><button class="btn gold" type="button" id="dlgClose">Got it</button></div>
+</div>
+<script src="locales/index.js" charset="utf-8"></script>
+<script src="locales/pt-BR.js" charset="utf-8"></script>
+<script src="i18n.js" charset="utf-8"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
